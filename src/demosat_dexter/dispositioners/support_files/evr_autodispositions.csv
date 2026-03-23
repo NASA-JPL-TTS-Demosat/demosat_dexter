@@ -1,0 +1,4 @@
+﻿Name,Message Regex,Headline,Disposition Message,Condition,Special Handling
+SIM_ERROR_MODULE_NOT_DEFINED,"Command ""CLOSE_SCI_PRODUCTS"" is in the ""dm"" module, which is not defined in the simulation.",Ops Check,Example of a regexMatch that flags the EVR,messageRegex,
+SIM_ERROR_MODULE_NOT_DEFINED,"Command ""SET_TLM_PROD_RATE"" is in the ""dm"" module, which is not defined in the simulation.",Nominal,Example of a regexMatch that marks the EVR as OK,messageRegex,
+SIM_ERROR_MODULE_NOT_DEFINED,"Command ""START_PLAYBACK"" is in the ""dm"" module, which is not defined in the simulation.",Unexpected,Example of a regexMatch that marks the EVR as not OK,messageRegex,
